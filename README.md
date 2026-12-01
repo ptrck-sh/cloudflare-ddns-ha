@@ -1,5 +1,10 @@
 # Cloudflare DDNS for Home Assistant
 
+> **Maintenance mode.** This integration gets bug and security fixes only. New
+> work happens in [DDNS Pulse](https://github.com/ptrck-sh/ddns-pulse-ha), which
+> covers Cloudflare and many other providers and can import your records from
+> here.
+
 Keeps Cloudflare DNS records pointed at your current public IP. Set up in the
 UI, no YAML, no add-on, no container, no shell script.
 
