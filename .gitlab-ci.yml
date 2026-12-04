@@ -4,13 +4,13 @@ stages:
   - release
 
 include:
-  - component: $CI_SERVER_FQDN/ptrck-sh/templates/ci-templates/base@0.23.0
+  - component: $CI_SERVER_FQDN/ptrck-sh/templates/ci-templates/base@0.24.2
     inputs:
       runner_tags:
         - homelab
-  - component: $CI_SERVER_FQDN/ptrck-sh/templates/ci-templates/pre-commit@0.23.0
-  - component: $CI_SERVER_FQDN/ptrck-sh/templates/ci-templates/security@0.23.0
-  - component: $CI_SERVER_FQDN/ptrck-sh/templates/ci-templates/alint-fix@0.23.0
+  - component: $CI_SERVER_FQDN/ptrck-sh/templates/ci-templates/pre-commit@0.24.2
+  - component: $CI_SERVER_FQDN/ptrck-sh/templates/ci-templates/security@0.24.2
+  - component: $CI_SERVER_FQDN/ptrck-sh/templates/ci-templates/alint-fix@0.24.2
 
 pytest:
   stage: test
