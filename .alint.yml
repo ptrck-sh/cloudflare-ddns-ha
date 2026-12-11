@@ -7,10 +7,10 @@ extends:
   - alint://bundled/agent-hygiene@v1
   - alint://bundled/agent-context@v1
   # renovate: datasource=gitlab-tags depName=ptrck-sh/templates/project-template-default
-  - https://gitlab.com/ptrck-sh/templates/project-template-default/-/raw/1.2.1/.alint/base.yml#sha256-cb6456c93851bcefe334a5b3fb2bf90dee1f736f6555f518ba2f96b0d3742794
+  - https://gitlab.com/ptrck-sh/templates/project-template-default/-/raw/1.2.2/.alint/base.yml#sha256-76fb801a9dd03319339b05daa16e0f6478ab430af2ecdbcea0e164bae39ef410
 
 # Lets the central policy use `ignore:` and create files (alint >= 0.24).
 # Same URLs as in `extends:`, without the hash. Renovate bumps both.
 trusted_extends:
   # renovate: datasource=gitlab-tags depName=ptrck-sh/templates/project-template-default
-  - https://gitlab.com/ptrck-sh/templates/project-template-default/-/raw/1.2.1/.alint/base.yml
+  - https://gitlab.com/ptrck-sh/templates/project-template-default/-/raw/1.2.2/.alint/base.yml
