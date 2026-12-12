@@ -4,17 +4,17 @@ stages:
   - release
 
 include:
-  - component: $CI_SERVER_FQDN/ptrck-sh/templates/ci-components/base@1.0.0
+  - component: $CI_SERVER_FQDN/ptrck-sh/templates/ci-components/base@1.0.1
     inputs:
       runner_tags:
         - homelab
-  - component: $CI_SERVER_FQDN/ptrck-sh/templates/ci-components/pre-commit@1.0.0
-  - component: $CI_SERVER_FQDN/ptrck-sh/templates/ci-components/security@1.0.0
-  - component: $CI_SERVER_FQDN/ptrck-sh/templates/ci-components/alint-fix@1.0.0
+  - component: $CI_SERVER_FQDN/ptrck-sh/templates/ci-components/pre-commit@1.0.1
+  - component: $CI_SERVER_FQDN/ptrck-sh/templates/ci-components/security@1.0.1
+  - component: $CI_SERVER_FQDN/ptrck-sh/templates/ci-components/alint-fix@1.0.1
 
 pytest:
   stage: test
-  image: ghcr.io/astral-sh/uv:0.13.12-python3.14-trixie-slim
+  image: ghcr.io/astral-sh/uv:0.13.14-python3.14-trixie-slim
   variables:
     UV_CACHE_DIR: $CI_PROJECT_DIR/.cache/uv
     UV_LINK_MODE: copy

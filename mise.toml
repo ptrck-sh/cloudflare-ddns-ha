@@ -1,7 +1,7 @@
 [tools]
 pre-commit = "4.7.0"
 glab = "1.100.0"
-uv = "0.13.12"
+uv = "0.13.14"
 
 [hooks]
 enter = """
